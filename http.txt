@@ -14,8 +14,6 @@ http://nyaa.tracker.wf:7777/announce
 
 http://open.tracker.cl:1337/announce
 
-http://opentracker.lain.moscow:6969/announce
-
 http://retracker01-msk-virt.corbina.net:80/announce
 
 http://static.nyap2p.com:8080/announce
@@ -35,6 +33,8 @@ http://tracker.dler.com:6969/announce
 http://tracker.dler.org:6969/announce
 
 http://tracker.edkj.club:6969/announce
+
+http://tracker.internetwarriors.net:1337/announce
 
 http://tracker.mywaifu.best:6969/announce
 
@@ -101,6 +101,8 @@ https://tracker.qingwapt.org:443/announce
 https://tracker.vectahosting.eu:443/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
+
+https://tracker.zhuqiy.com:443/announce
 
 https://tracker1.520.jp:443/announce
 
